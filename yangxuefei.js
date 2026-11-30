@@ -1,7 +1,7 @@
 window.__dsh3 = {
   "people": {
     "杨学飞": {
-      "enabled": true,
+      "enabled": false,
       "sites": [
         {
           "name": "江苏华晓医药有限公司",
