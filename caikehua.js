@@ -1,7 +1,7 @@
 window.__dsh3 = {
   "people": {
     "蔡可化": {
-      "enabled": true,
+      "enabled": false,
       "sites": [
         {
           "name": "国药控股徐州有限公司",
