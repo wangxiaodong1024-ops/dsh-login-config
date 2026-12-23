@@ -40,6 +40,15 @@ window.__dsh3 = {
           "hideSave": true
         },
         {
+          "name": "华润南京医药有限公司",
+          "url": "http://lxhrjs.crpcg.com",
+          "host": "lxhrjs.crpcg.com",
+          "account": "hr-hd",
+          "pwdCipher": "wq7DpsOhwqXCmMKnwqzCosKwwrzCrMKeXWRm",
+          "hasCaptcha": true,
+          "hideSave": true
+        },
+        {
           "name": "江苏九州通医药有限公司",
           "url": "http://flow.jztit.com/user/login.html",
           "host": "flow.jztit.com",
