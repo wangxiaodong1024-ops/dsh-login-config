@@ -30,12 +30,30 @@ window.__dsh3 = {
           "hasCaptcha": false,
           "hideSave": true
         },
-        {
+         {
           "name": "国药控股泰州有限公司",
           "url": "http://flow.sinopharm-yz.com:8082/login.aspx",
           "host": "flow.sinopharm-yz.com:8082",
           "account": "杭州中美华东",
           "pwdCipher": "wqTCvcK7wobCucKtwqfCpcKmwrPCv8KeXWRm",
+          "hasCaptcha": false,
+          "hideSave": true
+        },
+        {
+          "name": "南京医药股份有限公司",
+          "url": "http://222.190.117.9/member/ysfw",
+          "host": "222.190.117.9",
+          "account": "1022002",
+          "pwdCipher": "wq7DpsOhwqXCmMKnwqzCosKwwrzCrMKeXWRm",
+          "hasCaptcha": false,
+          "hideSave": true
+        },
+        {
+          "name": "江苏九州通医药有限公司",
+          "url": "http://flow.jztit.com/user/login.html",
+          "host": "flow.jztit.com",
+          "account": "hzzmhdcf",
+          "pwdCipher": "wq7DpsOhwqXCmcKrwr7DgsKmwpvCog==",
           "hasCaptcha": false,
           "hideSave": true
         }
