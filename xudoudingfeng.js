@@ -138,11 +138,20 @@ window.__dsh3 = {
           "hasCaptcha": true,
           "hideSave": true
         },
-        {
+         {
           "name": "南京医药扬州有限公司",
           "url": "http://222.190.117.9/member/yzyy/",
           "host": "222.190.117.9",
           "account": "hzzmhd",
+          "pwdCipher": "wq7DpsOhwqXCmMKnwqzCosKwwrzCrMKeXWRm",
+          "hasCaptcha": false,
+          "hideSave": true
+        },
+        {
+          "name": "南京医药(淮安)天颐有限公司",
+          "url": "http://222.190.117.9/member/haty",
+          "host": "222.190.117.9",
+          "account": "zhongmhd",
           "pwdCipher": "wq7DpsOhwqXCmMKnwqzCosKwwrzCrMKeXWRm",
           "hasCaptcha": false,
           "hideSave": true
